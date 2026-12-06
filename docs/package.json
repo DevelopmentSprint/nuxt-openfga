@@ -10,7 +10,7 @@
   },
   "packageManager": "pnpm@10.26.1",
   "devDependencies": {
-    "docus": "^5.15.0",
+    "docus": "^5.15.1",
     "nuxt": "^4.6.3"
   }
 }
